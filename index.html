@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Wikipedia, the free encyclopedia. Search articles or choose from Wikipedia's language editions.">
+  <title>Wikipedia — The Free Encyclopedia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand" aria-label="Wikipedia">
+      <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-labelledby="logo-title">
+        <title id="logo-title">Wikipedia globe</title>
+        <circle cx="50" cy="50" r="44" fill="#f8f9fa" stroke="#a2a9b1" stroke-width="1.5"/>
+        <path d="M17 34h66M13 50h74M18 67h64M50 7c-12 12-18 27-18 43s6 31 18 43m0-86c12 12 18 27 18 43s-6 31-18 43M27 18c7 5 15 7 23 7s16-2 23-7M27 82c7-5 15-7 23-7s16 2 23 7" fill="none" stroke="#a2a9b1" stroke-width="1"/>
+        <text x="50" y="61" fill="#202122" font-family="Georgia, serif" font-size="29" text-anchor="middle">W</text>
+      </svg>
+      <p class="brand-name">WIKIPEDIA</p>
+      <p class="brand-tagline">The Free Encyclopedia</p>
+    </header>
+
+    <form class="search" action="https://en.wikipedia.org/w/index.php" method="get" role="search">
+      <div class="search-field">
+        <label class="sr-only" for="search-input">Search Wikipedia</label>
+        <input class="search-input" id="search-input" type="search" name="search" placeholder="Search Wikipedia" autocomplete="off" required>
+        <label class="sr-only" for="search-language">Search language</label>
+        <select class="language-select" id="search-language" aria-label="Search language">
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+          <option value="ja">日本語</option>
+          <option value="de">DE</option>
+          <option value="fr">FR</option>
+          <option value="ru">RU</option>
+          <option value="zh">中文</option>
+          <option value="it">IT</option>
+        </select>
+      </div>
+      <button class="search-button" type="submit" aria-label="Search">
+        <svg viewBox="0 0 20 20" aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="m13 13 4 4" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </button>
+    </form>
+
+    <nav class="languages" aria-label="Wikipedia language editions">
+      <a class="language" href="https://en.wikipedia.org/"><strong>English</strong><span>6,944,000+ articles</span></a>
+      <a class="language" href="https://es.wikipedia.org/"><strong>Español</strong><span>2,000,000+ artículos</span></a>
+      <a class="language" href="https://ja.wikipedia.org/"><strong>日本語</strong><span>1,450,000+ 記事</span></a>
+      <a class="language" href="https://de.wikipedia.org/"><strong>Deutsch</strong><span>3.0 Millionen+ Artikel</span></a>
+      <a class="language" href="https://fr.wikipedia.org/"><strong>Français</strong><span>2 700 000+ articles</span></a>
+      <a class="language" href="https://ru.wikipedia.org/"><strong>Русский</strong><span>2 000 000+ статей</span></a>
+      <a class="language" href="https://zh.wikipedia.org/"><strong>中文</strong><span>1,470,000+ 條目</span></a>
+      <a class="language" href="https://it.wikipedia.org/"><strong>Italiano</strong><span>1 900 000+ voci</span></a>
+    </nav>
+
+    <div class="more-languages">
+      <a href="https://www.wikipedia.org/#languages">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm5.9 7h-3.1a13 13 0 0 0-1-4.2A6.03 6.03 0 0 1 15.9 9ZM10 4c.8 1.2 1.4 3 1.6 5H8.4c.2-2 .8-3.8 1.6-5ZM4.1 11h3.1c.1 1.6.5 3.1 1 4.2A6.03 6.03 0 0 1 4.1 11ZM7.2 9H4.1a6.03 6.03 0 0 1 4.1-4.2 13 13 0 0 0-1 4.2Zm2.8 7c-.8-1.2-1.4-3-1.6-5h3.2c-.2 2-.8 3.8-1.6 5Zm1.8-.8a13 13 0 0 0 1-4.2h3.1a6.03 6.03 0 0 1-4.1 4.2Z"/></svg>
+        Read Wikipedia in your language
+      </a>
+    </div>
+
+    <hr class="divider">
+
+    <footer>
+      <div class="footer">
+        <section>
+          <div class="foundation">
+            <svg class="foundation-mark" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 15h24M7 20h26M9 25h22M20 3c-6 5-9 11-9 17s3 12 9 17m0-34c6 5 9 11 9 17s-3 12-9 17" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+            <p><a href="https://wikimediafoundation.org/">Wikipedia</a> is hosted by the <a href="https://wikimediafoundation.org/">Wikimedia Foundation</a>, a non-profit organization that also hosts a range of other projects.</p>
+          </div>
+          <div class="app-promo">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia_app_tile.png" alt="" loading="lazy">
+            <div>
+              <strong>Download Wikipedia for Android or iOS</strong>
+              <p>Save your favorite articles to read offline, sync your reading lists, and learn about the world around you.</p>
+              <div class="app-badges">
+                <a href="https://play.google.com/store/apps/details?id=org.wikipedia"><img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/google-play.svg" alt="Get it on Google Play" loading="lazy"></a>
+                <a href="https://apps.apple.com/app/wikipedia/id324715238"><img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/app-store.svg" alt="Download on the App Store" loading="lazy"></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <nav class="projects" aria-label="Wikimedia projects">
+          <a class="project" href="https://commons.wikimedia.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikimedia-logo.png" alt="" loading="lazy">
+            <span><strong>Commons</strong>Free media collection</span>
+          </a>
+          <a class="project" href="https://www.wiktionary.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wiktionary-logo.png" alt="" loading="lazy">
+            <span><strong>Wiktionary</strong>Free dictionary</span>
+          </a>
+          <a class="project" href="https://www.wikibooks.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikibooks-logo.png" alt="" loading="lazy">
+            <span><strong>Wikibooks</strong>Free textbooks</span>
+          </a>
+          <a class="project" href="https://www.wikinews.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikinews-logo.png" alt="" loading="lazy">
+            <span><strong>Wikinews</strong>Free news source</span>
+          </a>
+          <a class="project" href="https://www.wikidata.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikidata-logo.png" alt="" loading="lazy">
+            <span><strong>Wikidata</strong>Free knowledge base</span>
+          </a>
+          <a class="project" href="https://www.wikiversity.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikiversity-logo.png" alt="" loading="lazy">
+            <span><strong>Wikiversity</strong>Free learning resources</span>
+          </a>
+          <a class="project" href="https://www.wikiquote.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikiquote-logo.png" alt="" loading="lazy">
+            <span><strong>Wikiquote</strong>Free quote compendium</span>
+          </a>
+          <a class="project" href="https://www.mediawiki.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/MediaWiki-logo.png" alt="" loading="lazy">
+            <span><strong>MediaWiki</strong>Free &amp; open wiki application</span>
+          </a>
+          <a class="project" href="https://www.wikisource.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikisource-logo.png" alt="" loading="lazy">
+            <span><strong>Wikisource</strong>Free library</span>
+          </a>
+          <a class="project" href="https://species.wikimedia.org/">
+            <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikispecies-logo.png" alt="" loading="lazy">
+            <span><strong>Wikispecies</strong>Free species directory</span>
+          </a>
+        </nav>
+      </div>
+      <p class="legal">This page is available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike License</a> · <a href="https://foundation.wikimedia.org/wiki/Privacy_policy">Terms of Use</a> · <a href="https://foundation.wikimedia.org/wiki/Privacy_policy">Privacy Policy</a></p>
+    </footer>
+  </main>
+
+  <script>
+    const searchForm = document.querySelector(".search");
+    const languageSelect = document.querySelector("#search-language");
+
+    searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const searchTerm = document.querySelector("#search-input").value.trim();
+      if (!searchTerm) return;
+
+      const language = languageSelect.value;
+      const searchUrl = new URL(`https://${language}.wikipedia.org/w/index.php`);
+      searchUrl.searchParams.set("search", searchTerm);
+      window.location.assign(searchUrl);
+    });
+  </script>
+</body>
+</html>
